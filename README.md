@@ -22,4 +22,4 @@ Because it uses Vue3's rendering engine under the hood, Vue3 Splitting is fully 
 
 ---
 
-For full installation instructions and documentation, please visit [evoMark](https://southcoastweb.co.uk/open-source-software/vue-3-splitting/).
+For full installation instructions and documentation, please visit [evoMark](https://evomark.co.uk/open-source-software/vue3-splitting/).
